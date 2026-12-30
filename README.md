@@ -6,12 +6,14 @@
 
 A una flota las alertas le llegaban por mail y se traspapelaban. IterTrack reúne sus camiones en una sola pantalla. Ya se probó con un equipo GPS en un vehículo real.
 
-https://github.com/user-attachments/assets/7b9ee693-d8e1-480f-97b7-ed030e56eb09
+https://github.com/user-attachments/assets/2c15efc1-7f40-454b-907b-e368764bcc0e
 
 ![Rutas](media/captura-2-rutas.png)
 ![Reportes](media/captura-3-reportes.png)
 
 ## Asistente de IA (MCP, solo lectura)
+
+Un asistente de IA consulta los datos de la demo por MCP. IterTrack es de solo lectura: en la última captura, las revisiones las agenda el conector de Google Calendar.
 
 ![Flota en vivo](media/captura-mcp-1.png)
 ![Tablero de flota](media/captura-mcp-2.png)

@@ -6,12 +6,14 @@
 
 A fleet was getting its alerts by email, and they were getting lost. IterTrack brings all its trucks together on a single screen. It has already been tested with a GPS device in a real vehicle.
 
-https://github.com/user-attachments/assets/7b9ee693-d8e1-480f-97b7-ed030e56eb09
+https://github.com/user-attachments/assets/2c15efc1-7f40-454b-907b-e368764bcc0e
 
 ![Routes](media/captura-2-rutas.png)
 ![Reports](media/captura-3-reportes.png)
 
 ## AI assistant (MCP, read-only)
+
+An AI assistant queries the demo data through MCP. IterTrack is read-only: in the last screenshot, the Google Calendar connector schedules the reviews.
 
 ![Live fleet](media/captura-mcp-1.png)
 ![Fleet dashboard](media/captura-mcp-2.png)
