@@ -6,6 +6,13 @@
 
 A fleet was getting its alerts by email, and they were getting lost. IterTrack brings all its trucks together on a single screen. It has already been tested with a GPS device in a real vehicle.
 
+[![IterTrack demo](media/captura-1-panel.png)](media/itertrack-demo.mp4)
+
+▶ [Watch the video (45 s)](media/itertrack-demo.mp4)
+
+![Routes](media/captura-2-rutas.png)
+![Reports](media/captura-3-reportes.png)
+
 ---
 
 ## For technical readers

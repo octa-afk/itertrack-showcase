@@ -6,6 +6,13 @@
 
 A una flota las alertas le llegaban por mail y se traspapelaban. IterTrack reúne sus camiones en una sola pantalla. Ya se probó con un equipo GPS en un vehículo real.
 
+[![Demo de IterTrack](media/captura-1-panel.png)](media/itertrack-demo.mp4)
+
+▶ [Ver el video (45 s)](media/itertrack-demo.mp4)
+
+![Rutas](media/captura-2-rutas.png)
+![Reportes](media/captura-3-reportes.png)
+
 ---
 
 ## Para perfiles técnicos
