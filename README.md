@@ -11,6 +11,13 @@ https://github.com/user-attachments/assets/7b9ee693-d8e1-480f-97b7-ed030e56eb09
 ![Rutas](media/captura-2-rutas.png)
 ![Reportes](media/captura-3-reportes.png)
 
+## Asistente de IA (MCP, solo lectura)
+
+![Flota en vivo](media/captura-mcp-1.png)
+![Tablero de flota](media/captura-mcp-2.png)
+![Kilómetros por día](media/captura-mcp-3.png)
+![Revisiones agendadas en Google Calendar](media/captura-mcp-4.png)
+
 ---
 
 ## Para perfiles técnicos

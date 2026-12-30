@@ -11,6 +11,13 @@ https://github.com/user-attachments/assets/7b9ee693-d8e1-480f-97b7-ed030e56eb09
 ![Routes](media/captura-2-rutas.png)
 ![Reports](media/captura-3-reportes.png)
 
+## AI assistant (MCP, read-only)
+
+![Live fleet](media/captura-mcp-1.png)
+![Fleet dashboard](media/captura-mcp-2.png)
+![Kilometers per day](media/captura-mcp-3.png)
+![Reviews scheduled in Google Calendar](media/captura-mcp-4.png)
+
 ---
 
 ## For technical readers
